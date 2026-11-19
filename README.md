@@ -1,6 +1,6 @@
 # Squirrel PDF releases
 
-**Open PDF, Read PDF, Go nuts.**
+**Open PDF. Read PDF. Go nuts.**
 
 This repository hosts the official, digitally signed installers for **Squirrel PDF** by Howspec Solutions.
 It contains no source code.
