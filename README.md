@@ -29,7 +29,7 @@ Every download is signed by **Howspec Solutions**.
 
   The output should say `accepted` and `source=Notarized Developer ID`.
 
-SHA-256 checksums are listed in `SHA256SUMS.txt` on each release.
+SHA-256 checksums are listed on each release: `SHA256SUMS.txt` for Windows and `SHA256SUMS-mac.txt` for macOS.
 
 ## Support
 Please contact Howspec Solutions through https://howspec.com.
